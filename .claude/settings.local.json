@@ -2,7 +2,9 @@
   "permissions": {
     "allow": [
       "Bash(python test/full_rerun.py)",
-      "Bash(python -c ':*)"
+      "Bash(python -c ':*)",
+      "Bash(python -c ' *)",
+      "Bash(python -m compression_lab.run)"
     ]
   }
 }

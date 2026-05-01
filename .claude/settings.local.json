@@ -4,7 +4,12 @@
       "Bash(python test/full_rerun.py)",
       "Bash(python -c ':*)",
       "Bash(python -c ' *)",
-      "Bash(python -m compression_lab.run)"
+      "Bash(python -m compression_lab.run)",
+      "Bash(git fetch *)",
+      "Bash(git checkout *)",
+      "Bash(git pull *)",
+      "Bash(git merge *)",
+      "Bash(git stash *)"
     ]
   }
 }
